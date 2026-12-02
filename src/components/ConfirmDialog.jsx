@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { ActivityIndicator, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 
-import { colors, radius, shadow, spacing } from '../theme';
+import { colors, fonts, radius, shadow, spacing } from '../theme';
 
 export default function ConfirmDialog({
   visible,
@@ -97,7 +97,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.md,
   },
   title: {
-    fontFamily: 'Georgia',
+    fontFamily: fonts.serif,
     fontSize: 18,
     fontWeight: '700',
     color: colors.text,

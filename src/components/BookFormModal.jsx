@@ -15,7 +15,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { STATUS_META, STATUS_OPTIONS } from '../constants/books';
-import { colors, radius, spacing } from '../theme';
+import { colors, fonts, radius, spacing } from '../theme';
 import StarRating from './StarRating';
 
 const EMPTY_FORM = {
@@ -366,7 +366,7 @@ const styles = StyleSheet.create({
     color: colors.accent,
   },
   title: {
-    fontFamily: 'Georgia',
+    fontFamily: fonts.serif,
     fontSize: 22,
     fontWeight: '700',
     color: colors.text,

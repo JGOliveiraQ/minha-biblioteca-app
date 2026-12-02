@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
-import { colors, radius, spacing } from '../theme';
+import { colors, fonts, radius, spacing } from '../theme';
 
 export default function EmptyState({ filtered, onAdd, onClearFilters }) {
   return (
@@ -60,7 +60,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.lg,
   },
   title: {
-    fontFamily: 'Georgia',
+    fontFamily: fonts.serif,
     fontSize: 19,
     fontWeight: '700',
     color: colors.text,

@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { colors, radius, spacing } from '../theme';
+import { colors, fonts, radius, spacing } from '../theme';
 
 function Stat({ value, label }) {
   return (
@@ -98,7 +98,7 @@ const styles = StyleSheet.create({
   },
   title: {
     color: colors.white,
-    fontFamily: 'Georgia',
+    fontFamily: fonts.serif,
     fontSize: 31,
     fontWeight: '700',
     letterSpacing: 0.2,
@@ -124,7 +124,7 @@ const styles = StyleSheet.create({
   },
   statValue: {
     color: colors.white,
-    fontFamily: 'Georgia',
+    fontFamily: fonts.serif,
     fontSize: 21,
     fontWeight: '700',
   },

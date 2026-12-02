@@ -3,7 +3,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { getCoverColors, getInitials } from '../constants/books';
-import { colors, radius, shadow, spacing } from '../theme';
+import { colors, fonts, radius, shadow, spacing } from '../theme';
 import StarRating from './StarRating';
 import StatusBadge from './StatusBadge';
 
@@ -106,7 +106,7 @@ const styles = StyleSheet.create({
   },
   coverInitials: {
     color: 'rgba(255, 255, 255, 0.95)',
-    fontFamily: 'Georgia',
+    fontFamily: fonts.serif,
     fontSize: 19,
     fontWeight: '700',
     letterSpacing: 1,
@@ -122,7 +122,7 @@ const styles = StyleSheet.create({
     paddingRight: spacing.sm,
   },
   title: {
-    fontFamily: 'Georgia',
+    fontFamily: fonts.serif,
     fontSize: 15.5,
     lineHeight: 20,
     fontWeight: '700',

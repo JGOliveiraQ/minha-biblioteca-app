@@ -1,3 +1,5 @@
+import { Platform } from 'react-native';
+
 export const colors = {
   background: '#F6F1E8',
   surface: '#FFFFFF',
@@ -51,6 +53,5 @@ export const shadow = {
 };
 
 export const fonts = {
-  serif: 'Georgia',
-  sans: undefined,
+  serif: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
 };

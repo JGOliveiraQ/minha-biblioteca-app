@@ -22,7 +22,7 @@ import LibraryHeader from '../components/LibraryHeader';
 import SearchBar from '../components/SearchBar';
 import Toast from '../components/Toast';
 import { SORT_OPTIONS, STATUS_META, STATUS_OPTIONS } from '../constants/books';
-import { colors, radius, shadow, spacing } from '../theme';
+import { colors, fonts, radius, shadow, spacing } from '../theme';
 
 export default function HomeScreen() {
   const insets = useSafeAreaInsets();
@@ -319,7 +319,7 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   sectionTitle: {
-    fontFamily: 'Georgia',
+    fontFamily: fonts.serif,
     fontSize: 19,
     fontWeight: '700',
     color: colors.text,
